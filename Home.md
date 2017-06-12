@@ -3,10 +3,11 @@
 # Outline
 ## Folder Structure
 hardware design  
+PCB board and schematic  
 lib   
 ├ examples   
 └ Fonts  
 main  
+└ data  
 ref  
-template  
-TODO  
+└ PCB_v1  
