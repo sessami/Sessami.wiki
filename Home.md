@@ -17,4 +17,5 @@
     - [Adafruit GFX](https://github.com/adafruit/Adafruit-GFX-Library)
     - [Adafruit ILI1934](https://github.com/adafruit/Adafruit_ILI9341)
 2. Copy [lib] to \Documents\Arduino\libraries and rename it as Sessami.  
-3. 
+3. Open [main]\main.ino
+4. Upload code to esp8266
