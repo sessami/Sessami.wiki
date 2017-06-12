@@ -14,7 +14,7 @@
 1. Install External Libraries  
     - [TimeLib](https://github.com/PaulStoffregen/Time)
     - [ArduinoJson](https://github.com/bblanchon/ArduinoJson)
-    - Adafruit GFX
-    - Adafruit ILI1934
+    - [Adafruit GFX](https://github.com/adafruit/Adafruit-GFX-Library)
+    - [Adafruit ILI1934](https://github.com/adafruit/Adafruit_ILI9341)
 2. Copy [lib] to \Documents\Arduino\libraries and rename it as Sessami.  
 3. 
