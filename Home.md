@@ -2,12 +2,11 @@
 
 # Outline
 ## Folder Structure
-hardware design  
-    PCB board and schematic  
-lib   
-├ examples   
-└ Fonts  
-main  
-└ data  
-ref  
-└ PCB_v1  
+[hardware design]  
+[lib]   
+├ [examples]   
+└ [Fonts]  
+[main]  
+└ [data]  
+[ref]  
+└ [PCB_v1]  
