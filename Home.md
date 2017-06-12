@@ -10,3 +10,11 @@
 └ [data]  
 [ref]  
 └ [PCB_v1]  
+##Guideline of Compile from clone
+1. Install External Libraries  
+    - [TimeLib](https://github.com/PaulStoffregen/Time)
+    - Arduino Json
+    - Adafruit GFX
+    - Adafruit ILI1934
+2. Copy [lib] to \Documents\Arduino\libraries and rename it as Sessami.  
+3. 
