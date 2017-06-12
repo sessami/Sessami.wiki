@@ -3,7 +3,7 @@
 # Outline
 ## Folder Structure
 hardware design  
-PCB board and schematic  
+    PCB board and schematic  
 lib   
 ├ examples   
 └ Fonts  
