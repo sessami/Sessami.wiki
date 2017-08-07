@@ -19,11 +19,11 @@ UI
 # Sessami Software
 The software is construct by 
 ## Folder Structure
-[hardware design]    .sch and .pcb  
-[lib]                libraries class  
+[hardware design]    //.sch and .pcb  
+[lib]                //libraries class  
 ├ [examples]   
 └ [Fonts]  
-[main]               controller and UI of sessami  
-└ [data]             icons written into SPI Flash Memory  
-[ref]                Useful Docs  
+[main]               //controller and UI of sessami  
+└ [data]             //icons written into SPI Flash Memory  
+[ref]                //Useful Docs  
 └ [PCB_v1]  
